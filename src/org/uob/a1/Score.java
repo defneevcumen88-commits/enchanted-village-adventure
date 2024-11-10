@@ -28,6 +28,6 @@ public class Score {
         return currentScore;
     }   
         
-   
+    }
         
 }
