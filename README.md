@@ -1,8 +1,8 @@
 # Enchanted Village Adventure
 
-A text-based adventure game developed in **Java** using **Object-Oriented Programming (OOP)** principles.
+A text-based adventure game developed in Java using Object-Oriented Programming (OOP) principles.
 
-This project was created as part of the **Object-Oriented Programming** module at the **University of Birmingham**. The game allows players to explore a magical world, collect items, solve puzzles, and navigate between different locations through text-based commands.
+**Code Assessment: 100%**
 
 ---
 
